@@ -172,5 +172,5 @@ This tool is for **educational purposes only**. The author is not responsible fo
 Aryan
 Syntecxhub Cyber Security Internship, Project 1
 
-- GitHub: [@aryanDeploy](https://github.com/aryanDeploy/))
+- GitHub: @aryanDeploy(https://github.com/aryanDeploy/)
 - LinkedIn: https://www.linkedin.com/in/aryan-sharma-soc/
